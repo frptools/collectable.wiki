@@ -28,7 +28,7 @@ Other raw data structures for advanced use as needed:
 - [ ] Splay tree
 - [ ] B-tree
 - [ ] B+ tree
-- [ ] Octree/RTree (spatial querying)
+- [ ] Octree/Quadtree/RTree (spatial querying)
 
 More ideas for data structures [can be found here](https://en.wikipedia.org/wiki/List_of_data_structures).
 
