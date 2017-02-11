@@ -10,12 +10,14 @@
 
 - Reactive functional projections, allowing a stack of data structures, each of which are a transformation on the layer above them. Only the top data structure will be modified directly; lower layers will be controlled by transformation functions that can be hot-swapped in-place in order to modify the projected output.
 
-Ideas for additional collection types, mostly able to be backed by existing data structures in Collectable.js:
+Ideas for additional collection types, mostly able to be backed by other underlying data structures in Collectable.js (some as analogs to Immutable.js, for completeness):
 
 - [ ] Range (sequential vs random)
 - [ ] Lazy sequences (relation to the original projections idea?)
 - [ ] Queue (standard vs priority)
 - [ ] Stack
+- [ ] Repeat
+- [ ] Record
 
 Other raw data structures for advanced use as needed:
 
@@ -25,6 +27,8 @@ Other raw data structures for advanced use as needed:
 - [ ] Suffix tree
 - [ ] B-tree
 - [ ] B+ tree
+
+More ideas for data structures [can be found here](https://en.wikipedia.org/wiki/List_of_data_structures).
 
 WASM may offer some great opportunities for creating much faster versions of the above, without the warts of JavaScript needing to be worked around just to maintain high performance.
 
