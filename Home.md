@@ -25,6 +25,7 @@ Other raw data structures for advanced use as needed:
 - [ ] Finger tree for more interesting BST-based scenarios
 - [ ] Cuckoo filter
 - [ ] Suffix tree
+- [ ] Splay tree
 - [ ] B-tree
 - [ ] B+ tree
 
