@@ -1,6 +1,6 @@
 # Road Map
 
-See the project board for progress and current priorities: https://github.com/frptools/collectable/projects
+See the [project board](https://github.com/frptools/collectable/projects) for progress and current priorities.
 
 ## 1.0
 
