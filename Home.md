@@ -11,6 +11,7 @@ See the [project board](https://github.com/frptools/collectable/projects) for pr
 ## Beyond 1.0
 
 - Reactive functional projections, allowing a stack of data structures, each of which are a transformation on the layer above them. Only the top data structure will be modified directly; lower layers will be controlled by transformation functions that can be hot-swapped in-place in order to modify the projected output.
+- More data structures
 
 ------
 
