@@ -5,7 +5,7 @@ See the [project board](https://github.com/frptools/collectable/projects) for pr
 ## 1.0
 
 - Five primary collection types: list, map, set, and sorted variants of the latter two
-- Optimisation of the list structure as per #9
+- Optimisation of the list structure as per [#19](https://github.com/frptools/collectable/issues/19)
 - Proper performance testing setup
 
 ## Beyond 1.0
