@@ -1,5 +1,7 @@
 # Road Map
 
+See the project board for progress and current priorities: https://github.com/frptools/collectable/projects
+
 ## 1.0
 
 - Five primary collection types: list, map, set, and sorted variants of the latter two
