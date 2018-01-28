@@ -36,4 +36,4 @@ Other raw data structures for advanced use as needed:
 
 More ideas for data structures [can be found here](https://en.wikipedia.org/wiki/List_of_data_structures).
 
-WASM may offer some great opportunities for creating much faster versions of the above when interop ceases to be an issue.
+WASM/Rust may offer some great opportunities for creating much faster versions of the above when WASM-JS interop ceases to be a performance issue.
