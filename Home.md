@@ -4,11 +4,11 @@ See the [project board](https://github.com/frptools/collectable/projects) for pr
 
 ## 1.0
 
-- ~~Six primary collection types: list, red-black tree, map, set, and sorted variants of the latter two~~
-- Optimisation of the list structure as per [#19](https://github.com/frptools/collectable/issues/19)
-- Proper performance testing setup
-- Documentation
-- API normalization between the different structures
+- [x] Six primary collection types: list, red-black tree, map, set, and sorted variants of the latter two
+- [ ] Optimisation of the list structure as per [#19](https://github.com/frptools/collectable/issues/19)
+- [ ] Proper performance testing setup
+- [ ] Documentation
+- [ ] API normalization between the different structures
 
 ## Beyond 1.0
 
