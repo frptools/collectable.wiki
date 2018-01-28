@@ -37,5 +37,3 @@ Other raw data structures for advanced use as needed:
 More ideas for data structures [can be found here](https://en.wikipedia.org/wiki/List_of_data_structures).
 
 WASM may offer some great opportunities for creating much faster versions of the above when interop ceases to be an issue.
-
-I'd love to see Collectable not only become a drop-in alternative to Immutable.js, but even eventually become one of the main players in that space, with functionality that is not available anywhere else.
