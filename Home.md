@@ -12,6 +12,7 @@ See the [project board](https://github.com/frptools/collectable/projects) for pr
 
 ## Beyond 1.0
 
+- Potential revision of some of the API design choices in SortedMap/SortedSet
 - More data structures
 
 Ideas for additional collection types, mostly able to be backed by other underlying data structures in Collectable.js (some as analogs to Immutable.js, for completeness):
